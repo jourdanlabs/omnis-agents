@@ -7,7 +7,7 @@
 import { resolveConfig, makeComplete } from "./providers.mjs";
 import { verifierHealthy, verifyUrl } from "./verifier.mjs";
 import { runAgent } from "./agent.mjs";
-import { NOVA } from "./personas.mjs";
+import { OMNIS_WING } from "./personas.mjs";
 
 const c = (n, s) => `\x1b[${n}m${s}\x1b[0m`;
 const vColor = (v) => (v === "APPROVED" ? c(32, v) : v === "REJECTED" ? c(31, v) : c(33, v));
@@ -25,13 +25,13 @@ if (!(await verifierHealthy())) {
 
 const config = resolveConfig();
 const complete = makeComplete(config);
-console.log(c(36, "NOVA on BIFROST cosmic-lite") + c(90, ` — ${config.providerName}/${config.model}\n`));
+console.log(c(36, "OMNIS WING on BIFROST cosmic-lite") + c(90, ` — ${config.providerName}/${config.model}\n`));
 
 for (const prompt of PROMPTS) {
   console.log(c(1, `Q: ${prompt}`));
   let firstVerdict = null;
   const r = await runAgent({
-    persona: NOVA,
+    persona: OMNIS_WING,
     task: prompt,
     complete,
     maxPasses: 3,

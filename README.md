@@ -1,4 +1,4 @@
-<h1 align="center">OMNISCLAW · NOVA</h1>
+<h1 align="center">OMNISCLAW · OMNIS WING</h1>
 
 <p align="center"><strong>Open autonomous agents that can't lie to your face.</strong></p>
 <p align="center"><em>Kept honest by the real <a href="https://github.com/jourdanlabs/bifrost">BIFROST</a> verifier. Built by JourdanLabs.</em></p>
@@ -12,7 +12,7 @@ it, and if it can't pass, the agent *revises itself* until it does — or ships
 the honest verdict instead of pretending.
 
 - **OMNISCLAW** — a careful agent for technical & operational work.
-- **NOVA** — a fast, plain-spoken conversational agent.
+- **OMNIS WING** — a fast, plain-spoken conversational agent.
 
 Same honesty spine. Bring your own model (OpenAI, xAI, Kimi, OpenRouter, Groq,
 Together, Fireworks, or a keyless local Ollama).
@@ -47,7 +47,7 @@ pnpm install && pnpm --filter @bifrost/cosmic-lite dev   # listens on 127.0.0.1:
 BIFROST_PROVIDER=ollama node cli.mjs --agent omnisclaw --show "Is Array.sort() stable? Be specific."
 
 # or bring a key:
-BIFROST_PROVIDER=openai BIFROST_API_KEY=sk-... node cli.mjs --agent nova
+BIFROST_PROVIDER=openai BIFROST_API_KEY=sk-... node cli.mjs --agent wing
 ```
 
 `--show` prints the honesty loop live. Omit a question for an interactive REPL.

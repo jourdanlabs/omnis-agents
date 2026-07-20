@@ -1,7 +1,7 @@
 {
-  "name": "omnisclaw-nova",
+  "name": "omnisclaw-wing",
   "version": "0.1.0",
-  "description": "Open autonomous agents (OMNISCLAW, NOVA) kept honest by the public BIFROST cosmic-lite verifier. Bring your own model.",
+  "description": "Open autonomous agents (OMNISCLAW, OMNIS WING) kept honest by the public BIFROST cosmic-lite verifier. Bring your own model.",
   "type": "module",
   "bin": { "omnisclaw": "cli.mjs" },
   "scripts": { "test": "node --test test.mjs", "demo": "node demo.mjs" },

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// OMNISCLAW / NOVA — open autonomous agents kept honest by the public BIFROST
-// cosmic-lite verifier. Bring your own model; bring up the verifier first.
+// OMNISCLAW / OMNIS WING — open autonomous agents kept honest by the public
+// BIFROST cosmic-lite verifier. Bring your own model; bring up the verifier first.
 import { createInterface } from "node:readline/promises";
 import { resolveConfig, makeComplete, PROVIDERS } from "./providers.mjs";
 import { verifierHealthy, verifyUrl } from "./verifier.mjs";
@@ -26,10 +26,10 @@ for (let i = 0; i < argv.length; i += 1) {
 }
 
 if (opts.help) {
-  console.log(`OMNISCLAW / NOVA — honest agents on BIFROST cosmic-lite
+  console.log(`OMNISCLAW / OMNIS WING — honest agents on BIFROST cosmic-lite
 
   node cli.mjs [question]                one-shot (omit for interactive REPL)
-  -a, --agent   omnisclaw | nova         which agent (default: nova)
+  -a, --agent   omnisclaw | wing         which agent (default: wing)
   -p, --provider ${Object.keys(PROVIDERS).join(" | ")}
   -m, --model   <model>                  override the model
       --passes  <n>                      max self-revisions (default 3)
@@ -41,7 +41,7 @@ if (opts.help) {
   process.exit(0);
 }
 
-const agent = PERSONAS[(opts.agent ?? process.env.BIFROST_AGENT ?? "nova").toLowerCase()];
+const agent = PERSONAS[(opts.agent ?? process.env.BIFROST_AGENT ?? "wing").toLowerCase()];
 if (!agent) {
   console.error(`unknown agent — choose: ${Object.keys(PERSONAS).join(", ")}`);
   process.exit(1);
