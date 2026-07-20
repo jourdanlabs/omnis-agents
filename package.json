@@ -1,10 +1,10 @@
 {
-  "name": "bifrost-lite",
+  "name": "omnisclaw-nova",
   "version": "0.1.0",
-  "description": "A tiny provider-agnostic guard that keeps an LLM agent from confidently lying. Zero dependencies.",
+  "description": "Open autonomous agents (OMNISCLAW, NOVA) kept honest by the public BIFROST cosmic-lite verifier. Bring your own model.",
   "type": "module",
-  "main": "bifrost-lite.mjs",
-  "exports": { ".": "./bifrost-lite.mjs" },
-  "scripts": { "test": "node --test test.mjs" },
-  "license": "MIT"
+  "bin": { "omnisclaw": "cli.mjs" },
+  "scripts": { "test": "node --test test.mjs", "demo": "node demo.mjs" },
+  "license": "MIT",
+  "keywords": ["ai", "agent", "verification", "hallucination", "bifrost", "jourdanlabs", "honesty"]
 }
