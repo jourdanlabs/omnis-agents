@@ -1,0 +1,10 @@
+{
+  "name": "bifrost-lite",
+  "version": "0.1.0",
+  "description": "A tiny provider-agnostic guard that keeps an LLM agent from confidently lying. Zero dependencies.",
+  "type": "module",
+  "main": "bifrost-lite.mjs",
+  "exports": { ".": "./bifrost-lite.mjs" },
+  "scripts": { "test": "node --test test.mjs" },
+  "license": "MIT"
+}
