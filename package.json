@@ -5,6 +5,6 @@
   "type": "module",
   "bin": { "omnisclaw": "cli.mjs" },
   "scripts": { "test": "node --test test.mjs", "demo": "node demo.mjs" },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["ai", "agent", "verification", "hallucination", "bifrost", "jourdanlabs", "honesty"]
 }

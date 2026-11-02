@@ -90,4 +90,4 @@ carry that guarantee, that's the paid tier. This one's a gift.
 
 ## License
 
-MIT. Take it, fork it, ship it. The verifier it talks to (BIFROST) is Apache-2.0.
+Apache-2.0. Take it, fork it, ship it. The verifier it talks to (BIFROST) is Apache-2.0.
